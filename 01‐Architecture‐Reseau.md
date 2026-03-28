@@ -14,7 +14,7 @@ Pour garantir la scalabilité et simplifier les règles de routage/pare-feu, le 
 | **Agence 01** | VLAN 100 (Data) | `10.1.0.0/24` | `10.1.0.254` | 5 Postes + Imprimantes |
 | **Agence 02** | VLAN 200 (Data) | `10.2.0.0/24` | `10.2.0.254` | 5 Postes + Imprimantes |
 | *...* | *...* | *...* | *...* | *...* |
-| **Agence 12** | VLAN 1200 (Data) | `10.12.0.0/24` | `10.12.0.254` | 5 Postes + Imprimantes |
+| **Agence 12** | VLAN 1200 (Data) | `10.12.0.0/24` | `10.12.0.254` | 5 Postes + Imprimantes |# ## ### 
 
 ## 3. Schéma Réseau (HLD)
 *(Insérer ici l'export image de ton schéma Canva)*

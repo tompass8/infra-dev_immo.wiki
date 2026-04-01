@@ -2,9 +2,9 @@
 
 Ce document présente l'estimation des dépenses d'investissement (CAPEX) nécessaires au déploiement de l'infrastructure informatique de la société Ymmo. Il couvre le siège social (30 collaborateurs) et les 12 agences distantes (60 collaborateurs au total), pour un parc global de 90 utilisateurs.
 
-*Le choix a été fait de s'orienter vers du matériel de gamme professionnelle (Enterprise Grade) afin de garantir la sécurité des données (VPN, VLANs) et la haute disponibilité des services.*
+*Le choix a été fait de s'orienter vers du matériel de gamme professionnelle afin de garantir la sécurité des données (VPN, VLANs) et la haute disponibilité des services.*
 
-## 1. Infrastructure Réseau & Serveurs (Cœur de réseau)
+## 1. Infrastructure Réseau & Serveurs
 Le siège centralise la puissance de calcul avec un serveur physique robuste destiné à être virtualisé (Hyperviseur), hébergeant le contrôleur de domaine (Windows) et les applicatifs métiers (Linux).
 
 | Catégorie | Équipement recommandé (Type) | Qté | Prix Unitaire (Est.) | Total HT |
@@ -17,10 +17,10 @@ Le siège centralise la puissance de calcul avec un serveur physique robuste des
 | **Réseau (Agences)** | Switchs 8/16 Ports Manageables (Gestion VLANs) | 12 | 150 € | **1 800 €** |
 | **Sous-total Infra** | | | | **14 900 €** |
 
-## 2. Parc Utilisateurs (Endpoints)
+## 2. Parc Utilisateurs 
 Ce poste de dépense représente l'équipement direct des 90 collaborateurs pour leur assurer des conditions de travail optimales.
 
-| Catégorie | Équipement recommandé (Type) | Qté | Prix Unitaire (Est.) | Total HT |
+| Catégorie | Équipement recommandé  | Qté | Prix Unitaire (Est.) | Total HT |
 | :--- | :--- | :---: | :---: | :---: |
 | **Postes Siège** | PC Portables Pro (Core i5/Ryzen 5, 16Go RAM) | 30 | 900 € | **27 000 €** |
 | **Postes Agences** | PC Portables Pro (Core i5/Ryzen 5, 16Go RAM) | 60 | 900 € | **54 000 €** |
@@ -33,6 +33,6 @@ Ce poste de dépense représente l'équipement direct des 90 collaborateurs pour
 > 📊 **BUDGET MATÉRIEL GLOBAL (CAPEX) : ~ 100 500 € HT**
 
 **Notes et exclusions :** Ce budget prévisionnel est une estimation matérielle pure. Il n'inclut pas :
-* Les licences logicielles (Windows Server, CALs utilisateurs, Microsoft 365).
+* Les licences logicielles (Windows Server, Microsoft 365).
 * Les abonnements télécoms (Lignes fibre optique du Siège et des Agences).
 * Les coûts de main-d'œuvre liés au déploiement.

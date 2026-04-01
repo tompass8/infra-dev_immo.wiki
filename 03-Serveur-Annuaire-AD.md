@@ -26,15 +26,15 @@ Avant de promouvoir le serveur en contrôleur de domaine, l'interface réseau do
 4. **Vérification :** Test de résolution DNS (`nslookup`) et vérification de la création automatique des dossiers `SYSVOL` et `NETLOGON`.
 
 ## 4. Structure Organisationnelle (Arborescence)
-Pour garder un annuaire propre et faciliter le déploiement des GPO, l'Active Directory est structuré en Unités Organisationnelles (OU) qui reflètent les pôles de l'entreprise :
+Pour garder un annuaire propre et faciliter le déploiement des GPO, l'Active Directory est structuré en Unités Organisationnelles (Y) qui reflètent les pôles de l'entreprise :
 
-* 📁 **OU_Ymmo** (Racine de l'entreprise)
-  * 📁 **OU_Utilisateurs**
-    * 📁 OU_Direction
-    * 📁 OU_Commercial
-    * 📁 OU_Comm_Marketing
-    * 📁 OU_Admin_RH_Juridique
-    * 📁 OU_IT_Support
-  * 📁 **OU_Groupes_Securite** (Contient les groupes pour la matrice des droits de fichiers)
-  * 📁 **OU_Ordinateurs** (Postes des collaborateurs)
-  * 📁 **OU_Serveurs** (Serveur Linux applicatif, etc.)
+* 📁 **Y_Ymmo** (Racine de l'entreprise)
+  * 📁 **Y_Utilisateurs**
+    * 📁 Y_Direction
+    * 📁 Y_Commercial
+    * 📁 Y_Comm_Marketing
+    * 📁 Y_Admin_RH_Juridique
+    * 📁 Y_IT_Support
+  * 📁 **Y_Groupes_Securite** (Contient les groupes pour la matrice des droits de fichiers)
+  * 📁 **Y_Ordinateurs** (Postes des collaborateurs)
+  * 📁 **Y_Serveurs** (Serveur Linux applicatif, etc.)

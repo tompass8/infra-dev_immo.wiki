@@ -35,4 +35,4 @@ Ce poste de dépense représente l'équipement direct des 90 collaborateurs pour
 **Notes et exclusions :** Ce budget prévisionnel est une estimation matérielle pure. Il n'inclut pas :
 * Les licences logicielles (Windows Server, CALs utilisateurs, Microsoft 365).
 * Les abonnements télécoms (Lignes fibre optique du Siège et des Agences).
-* Les coûts de main-d'œuvre liés au déploiement (OPEX).
+* Les coûts de main-d'œuvre liés au déploiement.

@@ -4,6 +4,7 @@
 * **Phase 1 : Cadrage**
   * [🌐 Architecture & Adressage IP](01-Architecture-Reseau)
   * [🗄️ Gestion des Droits d'Accès](02-Gestion-Droits-Acces)
+  * [💰 Budget Prévisionnel (CAPEX)](02b-Budget-Previsionnel)
 * **Phase 2 : Déploiement**
   * [📇 Serveur d'Annuaire (Active Directory)](03-Serveur-Annuaire-AD)
   * [🔒 Tunnels VPN IPsec](04-Tunnels-VPN)

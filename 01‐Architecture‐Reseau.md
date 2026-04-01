@@ -17,4 +17,4 @@ Pour garantir la scalabilité et simplifier les règles de routage/pare-feu, le 
 | **Agence 12** | VLAN 1200 (Data) | `10.12.0.0/24` | `10.12.0.254` | 5 Postes + Imprimantes |# ## ### 
 
 ## 3. Schéma Réseau (HLD)
-*(Insérer ici l'export image de ton schéma Canva)*
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/2738dd73-74ca-4d9d-aa9b-ceb634f8b7c3" />
